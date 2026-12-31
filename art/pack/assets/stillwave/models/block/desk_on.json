@@ -1,0 +1,6 @@
+{
+  "parent": "stillwave:block/desk",
+  "textures": {
+    "pulse": "stillwave:block/signal"
+  }
+}

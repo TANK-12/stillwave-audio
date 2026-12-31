@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:note_block"
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "stillwave:desk"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "known",
+      "ingredient"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stillwave:desk"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "stillwave:block/studio",
+  "textures": {
+    "pulse": "stillwave:block/signal"
+  }
+}

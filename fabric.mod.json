@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "stillwave",
+  "name": "Stillwave Audio · Forge Suite",
+  "version": "1.2.1",
+  "description": "Play local music through linked speakers and control playback in-game. Forge Suite for Fabric.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "stillwave.Stillwave"
+    ],
+    "client": [
+      "stillwave.Client"
+    ]
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/jlayer.jar"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "java": ">=25",
+    "minecraft": [
+      "26.4",
+      "26.4.1"
+    ],
+    "fabric-api": "*"
+  },
+  "authors": [
+    "Emerson"
+  ],
+  "license": "MIT",
+  "icon": "assets/stillwave/icon.png",
+  "contact": {
+    "homepage": "https://openzenith.app",
+    "sources": "https://github.com/TANK-12/stillwave-audio",
+    "issues": "https://github.com/TANK-12/stillwave-audio/issues"
+  }
+}

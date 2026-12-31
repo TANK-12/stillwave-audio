@@ -1,0 +1,15 @@
+Stillwave Audio uses the unmodified JavaZoom JLayer 1.0.1 MP3 decoder.
+Copyright JavaZoom and the contributors identified in the source files.
+Licensed under the GNU Lesser General Public License. See LGPL-2.1.txt and
+the corresponding source archive jlayer-sources.zip included in this mod.
+
+Binary and source from https://repo.maven.apache.org/maven2/javazoom/jlayer/1.0.1/
+SHA-256 for jlayer-1.0.1.jar
+850508c837454a1b06017c32a36876fae516de1e89a829f725fee1e6dcc52000
+SHA-256 for jlayer-1.0.1-sources.jar
+ecde410fc8940ab5d8d5a1d5c585870a3a194f4001701e66a27b8dd8cb7b75ce
+
+You may replace JLayer with a compatible modified version, including
+reverse engineering to debug those changes. To relink, substitute the
+decoder classes and resources in the nested JLayer jar, retaining its
+Fabric metadata, and repackage the mod. No music is distributed.
